@@ -18,7 +18,7 @@
 /* Full Background Image */
 body{
     min-height:100vh;
-    background-image: url("WhatsApp Image 2026-02-17 at 2.23.50 PM.jpeg");
+    background-image: url("https://saksham-stha.blogspot.com/2026/02/saksham-stha.html?m=1");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -131,7 +131,7 @@ body{
 
 <!-- Sidebar -->
 <div class="sidebar" id="sidebar">
-    <img src="WhatsApp Image 2026-02-17 at 2.23.50 PM.jpeg">
+    <img src="https://saksham-stha.blogspot.com/2026/02/saksham-stha.html?m=1">
     <h2>Saksham Shrestha</h2>
     <p>CSIT Student</p>
 
